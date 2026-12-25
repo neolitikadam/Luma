@@ -1,0 +1,5 @@
+Luma 0.3.0
+
+• Kurulum paketi: Luma artık tek bir DMG ile kurulur, VLC gerekmez.
+• Uygulama içinden güncelleme: yeni sürüm çıktığında Luma haber verir, indirmeden önce sorar.
+• Ayarlar > Hakkında ve Güncellemeler bölümü eklendi.

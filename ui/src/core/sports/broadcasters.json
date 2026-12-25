@@ -1,0 +1,16 @@
+{
+  "source": "teknoblog.com, 3 Ağustos 2026: 2026-27 yayıncı listesi (haber kaynağı, resmî teyit değil)",
+  "checked": "2026-12-14",
+  "rules": [
+    { "competition": "TR1", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "beIN Sports", "channels": ["bein1", "bein2", "bein3", "bein4", "bein5", "beinmax1", "beinmax2"] },
+    { "competition": "TRC", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "ATV, A Spor", "channels": ["aspor", "atv"] },
+    { "competition": "UCL", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "TRT, tabii", "channels": ["trt1", "trtspor", "tabiispor"] },
+    { "competition": "UEL", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "TRT, tabii", "channels": ["trt1", "trtspor", "tabiispor"] },
+    { "competition": "UECL", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "TRT, tabii", "channels": ["trt1", "trtspor", "tabiispor"] },
+    { "competition": "EPL", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "beIN Sports", "channels": ["bein1", "bein2", "bein3", "bein4", "bein5", "beinmax1", "beinmax2"] },
+    { "competition": "LIG1", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "beIN Sports", "channels": ["bein1", "bein2", "bein3", "bein4", "bein5", "beinmax1", "beinmax2"] },
+    { "competition": "LALIGA", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "S Sport", "channels": ["ssport1", "ssport2", "ssportplus"] },
+    { "competition": "SERIEA", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "S Sport", "channels": ["ssport1", "ssport2", "ssportplus"] },
+    { "competition": "BUND", "from": "2026-07-01", "to": "2027-06-30", "broadcaster": "S Sport", "channels": ["ssport1", "ssport2", "ssportplus"] }
+  ]
+}

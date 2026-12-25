@@ -1,0 +1,60 @@
+# macOS
+.DS_Store
+._*
+
+# Build output and dependencies
+.build/
+.swiftpm/
+build/
+node_modules/
+ui/dist/
+*.app
+*.dmg
+*.zip
+__pycache__/
+*.pyc
+
+# libVLC, copied from VLC.app by scripts/vendor-vlc.sh
+vendor/
+
+# IPTV lists and guides
+*.m3u
+*.m3u8
+*.xmltv
+xmltv*.xml
+*.xml.gz
+
+# Credentials and keys
+.env*
+*.pem
+*.key
+*.p12
+*.p8
+*.keychain
+*.keychain-db
+secrets.json
+vault.json
+
+# Personal databases
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Logs and diagnostic output
+*.log
+*.trace
+*.crash
+*.ips
+*.har
+*.pcap
+*.pcapng
+diagnostics/
+teshis/
+
+# Local tool state
+graphify-out/
+.claude/settings.local.json
+CLAUDE.local.md
