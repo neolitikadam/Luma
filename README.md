@@ -83,7 +83,6 @@ Dağıtılan pakette GPL kod olamaz. Kontrol: `scripts/check-bundle.py build/Lum
 
 - İmza varsayılan olarak ad-hoc; yeniden derlenen sürüm Anahtar Zinciri izni sorar. `./scripts/setup-signing.sh` ile ücretsiz, sabit bir yerel imza kurulabilir. Başka Mac'lere dağıtım için Developer ID ve notarization gerekir.
 - Resim içinde resim yalnızca AVPlayer ile çalışır.
-- Pakete giren libVLC eklentilerinin bir kısmı GPL'dir; dağıtımdan önce lisans incelemesi gerekir.
 
 ## Lisans
 
